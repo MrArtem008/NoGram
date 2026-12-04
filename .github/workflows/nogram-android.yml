@@ -122,9 +122,9 @@ jobs:
               "configuration_version": "1"
           }
 
-          Path("TMessagesProj/google-services.json").write_text(
-              json.dumps(firebase, indent=2)
-          )
+          firebase_text = json.dumps(firebase, indent=2)
+
+          Path("TMessagesProj/google-services.json").write_text(firebase_text)
           PY
 
       - name: Build APK
