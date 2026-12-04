@@ -3458,7 +3458,14 @@ updateStatus(UserConfig.getInstance(currentAccount).getCurrentUser(), false);
         //if (!onlySelect || initialDialogsType == DIALOGS_TYPE_FORWARD) {
             actionBar.setAddToContainer(false);
             actionBar.setCastShadows(false);
-            actionBar.setClipContent(true);
+            actionBar.setClipContent(true)
+            if (!onlySelect && folderId == 0 && communityId == 0) {
+    actionBar.setBackgroundColor(0xff527da3);
+    actionBar.setTitleColor(0xffffffff);
+    actionBar.setSubtitleColor(0xffe6eef5);
+    actionBar.setItemsColor(0xffffffff, false);
+    actionBar.setItemsBackgroundColor(0x22ffffff, false);
+            };
         //}
         actionBar.setTitleActionRunnable(() -> {
             if (initialDialogsType != DIALOGS_TYPE_WIDGET) {
