@@ -3460,11 +3460,11 @@ updateStatus(UserConfig.getInstance(currentAccount).getCurrentUser(), false);
             actionBar.setCastShadows(false);
             actionBar.setClipContent(true);
             if (!onlySelect && folderId == 0 && communityId == 0) {
-    actionBar.setBackgroundColor(0xff527da3);
-    actionBar.setTitleColor(0xffffffff);
-    actionBar.setSubtitleColor(0xffe6eef5);
-    actionBar.setItemsColor(0xffffffff, false);
-    actionBar.setItemsBackgroundColor(0x22ffffff, false);
+                    actionBar.setBackgroundColor(0xfff7f7fb);
+                actionBar.setTitleColor(0xff1b1b22);
+                actionBar.setSubtitleColor(0xff626779);
+                actionBar.setItemsColor(0xff39445f, false);
+                actionBar.setItemsBackgroundColor(0x14000000, false);
             }
         //}
         actionBar.setTitleActionRunnable(() -> {
