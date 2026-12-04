@@ -568,14 +568,14 @@ public class ThemeColors {
         defaultColors[key_chat_inQuote] = 0xff459BD8;
         defaultColors[key_chat_outQuote] = 0xff6AB860;
 
-        defaultColors[key_profile_creatorIcon] = 0xff3a95d5;
-        defaultColors[key_profile_actionIcon] = 0xff81868a;
-        defaultColors[key_profile_actionBackground] = 0xffffffff;
-        defaultColors[key_profile_actionPressedBackground] = 0x121a1d21;
-        defaultColors[key_profile_verifiedBackground] = TELEGRAM_COLOR;
+        defaultColors[key_profile_creatorIcon] = 0xff526a9a;
+        defaultColors[key_profile_actionIcon] = 0xff526a9a;
+        defaultColors[key_profile_actionBackground] = 0xfff1f2f8;
+        defaultColors[key_profile_actionPressedBackground] = 0x1f526a9a;
+        defaultColors[key_profile_verifiedBackground] = 0xff526a9a;
         defaultColors[key_profile_verifiedCheck] = 0xffffffff;
-        defaultColors[key_profile_title] = 0xff222222;
-        defaultColors[key_profile_status] = 0xff222222;
+        defaultColors[key_profile_title] = 0xff1b1b22;
+        defaultColors[key_profile_status] = 0xff626779;
         defaultColors[key_chat_tagAdmin] = 0xff40A920;
         defaultColors[key_chat_tagCreator] = 0xff955CDB;
 
