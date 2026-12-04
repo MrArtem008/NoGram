@@ -3326,7 +3326,7 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
             }
             drawMonoforumAvatar = false;
             drawCommunityAvatar = false;
-            avatarImage.setRoundRadius(dp(26));
+            avatarImage.setRoundRadius(dp(28));
             drawUnmute = false;
         } else {
             int oldUnreadCount = unreadCount;
