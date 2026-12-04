@@ -3445,6 +3445,10 @@ public class DialogsActivity extends BaseFragment implements NotificationCenter.
                 actionBar.addView(communityAvatarImage, LayoutHelper.createFrame(32, 32, Gravity.BOTTOM | Gravity.LEFT, 58, 0, 0, 12f));
             } else {
                 statusDrawable = new AnimatedEmojiDrawable.SwapAnimatedEmojiDrawable(null, dp(26));
+statusDrawable.center = true;
+
+actionBar.setTitle(getString(R.string.AppName), statusDrawable);
+updateStatus(UserConfig.getInstance(currentAccount).getCurrentUser(), false);;
                 statusDrawable.center = true;
                 logoDrawable = context.getResources().getDrawable(R.drawable.telegram_logo_2).mutate();
                 logoDrawable.setBounds(0, dp(2), logoDrawable.getIntrinsicWidth(), dp(2) + logoDrawable.getIntrinsicHeight());
