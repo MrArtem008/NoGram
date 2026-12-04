@@ -579,10 +579,10 @@ public class ThemeColors {
         defaultColors[key_chat_tagAdmin] = 0xff40A920;
         defaultColors[key_chat_tagCreator] = 0xff955CDB;
 
-        defaultColors[key_profile_tabText] = 0xff878c90;
-        defaultColors[key_profile_tabSelectedText] = 0xff3a95d5;
-        defaultColors[key_profile_tabSelectedLine] = 0xff4fa6e9;
-        defaultColors[key_profile_tabSelector] = 0x0f000000;
+        defaultColors[key_profile_tabText] = 0xff626779;
+        defaultColors[key_profile_tabSelectedText] = 0xff526a9a;
+        defaultColors[key_profile_tabSelectedLine] = 0xff526a9a;
+        defaultColors[key_profile_tabSelector] = 0x14526a9a;
 
         defaultColors[key_player_actionBarSelector] = 0x0f000000;
         defaultColors[key_player_actionBarTitle] = 0xff2f3438;
