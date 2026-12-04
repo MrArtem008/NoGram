@@ -81,8 +81,8 @@ public class ThemeColors {
         defaultColors[key_windowBackgroundChecked] = 0xff229AF0;
         defaultColors[key_windowBackgroundCheckText] = 0xffffffff;
         defaultColors[key_progressCircle] = 0xff1c93e3;
-        defaultColors[key_windowBackgroundWhiteGrayIcon] = 0xfff7f7fb;
-        defaultColors[key_windowBackgroundWhiteBlueText] = 0xff4092cd;
+        defaultColors[key_windowBackgroundWhiteGrayIcon] = 0xff626779;
+        defaultColors[key_windowBackgroundWhiteBlueText] = 0xff526a9a;
         defaultColors[key_windowBackgroundWhiteBlueText2] = 0xff3a95d5;
         defaultColors[key_windowBackgroundWhiteBlueText3] = 0xff2678b6;
         defaultColors[key_windowBackgroundWhiteBlueText4] = 0xff1c93e3;
@@ -96,7 +96,7 @@ public class ThemeColors {
         defaultColors[key_text_RedRegular] = 0xffcc2929;
         defaultColors[key_text_RedBold] = 0xffcc4747;
         defaultColors[key_fill_RedNormal] = 0xffeb5e5e;
-        defaultColors[key_windowBackgroundWhiteGrayText] = 0xff808384;
+        defaultColors[key_windowBackgroundWhiteGrayText] = 0xff626779;
         defaultColors[key_windowBackgroundWhiteGrayText2] = 0xff82868a;
         defaultColors[key_windowBackgroundWhiteGrayText3] = 0xff999999;
         defaultColors[key_windowBackgroundWhiteGrayText4] = 0xff808080;
@@ -104,7 +104,7 @@ public class ThemeColors {
         defaultColors[key_windowBackgroundWhiteGrayText6] = 0xff757575;
         defaultColors[key_windowBackgroundWhiteGrayText7] = 0xffc6c6c6;
         defaultColors[key_windowBackgroundWhiteGrayText8] = 0xff6d6d72;
-        defaultColors[key_windowBackgroundWhiteBlackText] = DEFAULT_BLACK_TEXT;
+        defaultColors[key_windowBackgroundWhiteBlackText] = 0xff1b1b22;
         defaultColors[key_windowBackgroundWhiteHintText] = 0xffa8a8a8;
         defaultColors[key_windowBackgroundWhiteValueText] = TELEGRAM_COLOR_TEXT;
         defaultColors[key_windowBackgroundWhiteLinkText] = TELEGRAM_COLOR_TEXT;
