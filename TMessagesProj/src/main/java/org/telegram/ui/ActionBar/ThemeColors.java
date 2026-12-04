@@ -342,7 +342,7 @@ public class ThemeColors {
         defaultColors[key_chat_compact_reactionTextSelected] = 0xFFFFFFFF;
         defaultColors[key_chat_outBubble] = 0xffdce5ff;
         defaultColors[key_chat_outBubbleGradientSelectedOverlay] = 0x14000000;
-        defaultColors[key_chat_outBubbleSelected] = 0xffd9f7c5;
+        defaultColors[key_chat_outBubbleSelected] = 0xffcbd8f5;
         defaultColors[key_chat_outBubbleShadow] = 0xff1e750c;
         defaultColors[key_chat_inMediaIcon] = 0xffffffff;
         defaultColors[key_chat_inMediaIconSelected] = 0xffeff8fe;
@@ -352,10 +352,10 @@ public class ThemeColors {
         defaultColors[key_chat_messageTextOut] = 0xff1b1b22;
         defaultColors[key_chat_messageLinkIn] = 0xff526a9a;
         defaultColors[key_chat_messageLinkOut] = 0xff526a9a;
-        defaultColors[key_chat_serviceText] = 0xffffffff;
-        defaultColors[key_chat_serviceLink] = 0xffffffff;
-        defaultColors[key_chat_serviceIcon] = 0xffffffff;
-        defaultColors[key_chat_mediaTimeBackground] = 0x66000000;
+        defaultColors[key_chat_outSentCheck] = 0xff526a9a;
+        defaultColors[key_chat_outSentCheckSelected] = 0xff526a9a;
+        defaultColors[key_chat_outSentCheckRead] = 0xff526a9a;
+        defaultColors[key_chat_outSentCheckReadSelected] = 0xff526a9a;
         defaultColors[key_chat_outSentCheck] = 0xff5db050;
         defaultColors[key_chat_outSentCheckSelected] = 0xff5db050;
         defaultColors[key_chat_outSentCheckRead] = 0xff5db050;
