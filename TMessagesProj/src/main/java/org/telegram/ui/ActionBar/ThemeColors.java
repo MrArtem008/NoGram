@@ -348,10 +348,10 @@ public class ThemeColors {
         defaultColors[key_chat_inMediaIconSelected] = 0xffeff8fe;
         defaultColors[key_chat_outMediaIcon] = 0xffefffde;
         defaultColors[key_chat_outMediaIconSelected] = 0xffe1f8cf;
-        defaultColors[key_chat_messageTextIn] = 0xff000000;
-        defaultColors[key_chat_messageTextOut] = 0xff000000;
-        defaultColors[key_chat_messageLinkIn] = 0xff2678b6;
-        defaultColors[key_chat_messageLinkOut] = 0xff2678b6;
+        defaultColors[key_chat_messageTextIn] = 0xff1b1b22;
+        defaultColors[key_chat_messageTextOut] = 0xff1b1b22;
+        defaultColors[key_chat_messageLinkIn] = 0xff526a9a;
+        defaultColors[key_chat_messageLinkOut] = 0xff526a9a;
         defaultColors[key_chat_serviceText] = 0xffffffff;
         defaultColors[key_chat_serviceLink] = 0xffffffff;
         defaultColors[key_chat_serviceIcon] = 0xffffffff;
