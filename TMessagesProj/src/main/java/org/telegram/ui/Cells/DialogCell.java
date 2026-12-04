@@ -2494,7 +2494,7 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
         if (useForceThreeLines || SharedConfig.useThreeLinesLayout) {
             avatarTop = dp(13);
             messageNameTop = dp(32);
-            timeTop = dp(13);
+            timeTop = dp(14);
             errorTop = dp(42.33f);
             pinTop = dp(43);
             countTop = dp(42.33f);
@@ -2517,7 +2517,7 @@ public class DialogCell extends BaseCell implements StoriesListPlaceProvider.Ava
         } else {
             avatarTop = dp(12);
             messageNameTop = dp(31);
-            timeTop = dp(16);
+            timeTop = dp(17);
             errorTop = dp(38);
             pinTop = dp(39);
             countTop = isTopic ? dp(35f) : dp(38f);
