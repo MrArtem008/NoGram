@@ -294,7 +294,7 @@ public class ThemeColors {
         defaultColors[key_chat_outGreenCall] = 0xff00c853;
         defaultColors[key_chat_lockIcon] = 0xff222222;
         defaultColors[key_chat_muteIcon] = 0xff79817e;
-        defaultColors[key_chat_inBubble] = 0xffffffff;
+        defaultColors[key_chat_inBubble] = 0xfff1f2f8;
         defaultColors[key_chat_inBubbleSelected] = 0xffecf7fd;
         defaultColors[key_chat_inBubbleShadow] = 0xff1d3753;
         defaultColors[key_chat_compact_background] = 0xffffffff;
@@ -519,12 +519,12 @@ public class ThemeColors {
         defaultColors[key_chat_replyPanelClose] = 0xff8e959b;
         defaultColors[key_chat_replyPanelName] = TELEGRAM_COLOR_TEXT;
         defaultColors[key_chat_replyPanelLine] = 0xffe8e8e8;
-        defaultColors[key_chat_messagePanelBackground] = 0xffffffff;
+        defaultColors[key_chat_messagePanelBackground] = 0xfff7f7fb;
         defaultColors[key_chat_messagePanelText] = 0xff000000;
         defaultColors[key_chat_messagePanelHint] = 0xff858a84;
         defaultColors[key_chat_messagePanelCursor] = 0xff54a1db;
         defaultColors[key_chat_messagePanelShadow] = 0xff000000;
-        defaultColors[key_chat_messagePanelIcons] = 0xff8e959b;
+        defaultColors[key_chat_messagePanelIcons] = 0xff626779;
         defaultColors[key_chat_recordedVoicePlayPause] = 0xffffffff;
         defaultColors[key_chat_recordedVoiceDot] = 0xffda564d;
         defaultColors[key_chat_recordedVoiceBackground] = 0xff5DADE8;
@@ -532,7 +532,7 @@ public class ThemeColors {
         defaultColors[key_chat_recordedVoiceProgress] = 0xffB1DEFF;
         defaultColors[key_chat_recordedVoiceProgressInner] = 0xffffffff;
         defaultColors[key_chat_recordVoiceCancel] = 0xff3A95D4;
-        defaultColors[key_chat_messagePanelSend] = TELEGRAM_COLOR;
+        defaultColors[key_chat_messagePanelSend] = 0xff526a9a;
         defaultColors[key_chat_messagePanelVoiceLock] = 0xffa4a4a4;
         defaultColors[key_chat_messagePanelVoiceLockBackground] = 0xffffffff;
         defaultColors[key_chat_messagePanelVoiceLockShadow] = 0xff000000;
