@@ -1,1 +1,139 @@
+name: NoGram Android APK
 
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+
+    steps:
+      - name: Download source
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          lfs: true
+
+      - name: Install Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install build components
+        run: |
+          sdkmanager --install \
+            "platforms;android-36" \
+            "build-tools;36.0.0" \
+            "ndk;27.2.12479018" \
+            "cmake;3.22.1"
+          yes | sdkmanager --licenses
+
+      - name: Configure NoGram
+        env:
+          API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+        run: |
+          set -e
+          if [ -z "$API_ID" ] || [ -z "$API_HASH" ]; then
+            echo "Add TELEGRAM_API_ID and TELEGRAM_API_HASH in GitHub Secrets"
+            exit 1
+          fi
+
+          python3 - <<'PY'
+          import os, re, json
+          from pathlib import Path
+
+          p = Path("TMessagesProj/src/main/java/org/telegram/messenger/BuildVars.java")
+          s = p.read_text()
+
+          s, a = re.subn(
+              r'public static int APP_ID = [0-9]+;',
+              'public static int APP_ID = ' + os.environ["API_ID"] + ';',
+              s, count=1
+          )
+          s, b = re.subn(
+              r'public static String APP_HASH = "[^"]*";',
+              'public static String APP_HASH = "' + os.environ["API_HASH"] + '";',
+              s, count=1
+          )
+
+          if a != 1 or b != 1:
+              raise SystemExit("Could not configure Telegram API")
+
+          s = re.sub(
+              r'public static boolean SUPPORTS_PASSKEYS = true;',
+              'public static boolean SUPPORTS_PASSKEYS = false;', s
+          )
+          s = re.sub(
+              r'public static boolean SUPPORTS_FPNV = true;',
+              'public static boolean SUPPORTS_FPNV = false;', s
+          )
+          p.write_text(s)
+
+          p = Path("gradle.properties")
+          s = p.read_text()
+          s = re.sub(r'(?m)^APP_PACKAGE=.*$', 'APP_PACKAGE=org.nogram.messenger', s)
+          s = re.sub(
+              r'(?m)^org.gradle.jvmargs=.*$',
+              'org.gradle.jvmargs=-Xmx5g -XX:MaxMetaspaceSize=1g', s
+          )
+          p.write_text(s)
+
+          p = Path("TMessagesProj/src/main/res/values/strings.xml")
+          s = p.read_text()
+          s, count = re.subn(
+              r'<string name="AppName">[^<]*</string>',
+              '<string name="AppName">NoGram</string>', s, count=1
+          )
+          if count != 1:
+              raise SystemExit("AppName not found")
+          p.write_text(s)
+
+          firebase = {
+              "project_info": {
+                  "project_number": "000000000000",
+                  "project_id": "nogram-placeholder",
+                  "storage_bucket": "nogram-placeholder.appspot.com"
+              },
+              "client": [{
+                  "client_info": {
+                      "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
+                      "android_client_info": {
+                          "package_name": "org.nogram.messenger.beta"
+                      }
+                  },
+                  "api_key": [{
+                      "current_key": "AIzaSyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                  }]
+              }],
+              "configuration_version": "1"
+          }
+
+          Path("TMessagesProj/google-services.json").write_text(
+              json.dumps(firebase, indent=2)
+          )
+          PY
+
+      - name: Build APK
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon --stacktrace :TMessagesProj_App:assembleAfatDebug
+
+      - name: Save APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: NoGram-APK
+          path: TMessagesProj_App/build/outputs/apk/afat/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7
