@@ -3465,7 +3465,7 @@ updateStatus(UserConfig.getInstance(currentAccount).getCurrentUser(), false);
     actionBar.setSubtitleColor(0xffe6eef5);
     actionBar.setItemsColor(0xffffffff, false);
     actionBar.setItemsBackgroundColor(0x22ffffff, false);
-            };
+            }
         //}
         actionBar.setTitleActionRunnable(() -> {
             if (initialDialogsType != DIALOGS_TYPE_WIDGET) {
