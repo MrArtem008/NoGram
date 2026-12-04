@@ -125,6 +125,7 @@ jobs:
           firebase_text = json.dumps(firebase, indent=2)
 
           Path("TMessagesProj/google-services.json").write_text(firebase_text)
+          Path("TMessagesProj_App/google-services.json").write_text(firebase_text)
           PY
 
       - name: Build APK
